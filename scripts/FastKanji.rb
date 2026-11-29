@@ -3307,6 +3307,7 @@ class KD
     :"cramps" => [30169, 30169, ["KEI"], ["tsu.ru","hikits.ru"], [""], ["cramps"], 0, 0],
     :"constipation" => [30174, 30174, ["HI"], ["tsukae"], [""], ["constipation"], 0, 0],
     :"lump" => [30244, 30244, ["RYOU","RU"], ["kobu"], [""], ["lump"], 0, 0],
+    :"hot*temper" => [30279, 30279, ["KAN"], ["hikitsuke"], [""], ["hot temper"], 0, 0],
     :"snowman" => [30339, 30339, ["BOU","BAKU"], ["katara","katadoru"], [""], ["snowman"], 0, 0],
     :"exhausted" => [30433, 30433, ["JIN","SAN"], ["tsu.kusu","tsu.kiru","tsu.kasu","sakuduki","kotogoto.ku"], [""], ["exhausted"], 0, 0],
     :"round*primitive" => [30552, 30552, [""], [""], [""], ["round primitive"], 0, 0],

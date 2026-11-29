@@ -1500,6 +1500,7 @@ var kanji_table = []kanji_table_entry{
 	{"horse's*bit", 37532},
 	{"horse*chestnut", 26627},
 	{"horse*mackerel", 39925},
+	{"hot*temper", 30279},
 	{"hot*water", 28271},
 	{"house", 23478},
 	{"house*primitive", 23424},
