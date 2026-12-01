@@ -3296,6 +3296,7 @@ class KD
     :"[old]*contend" => [29229, 29229, ["SOU"], ["araso.u","ika.deka"], [""], ["[old] contend"], 0, 0],
     :"migrating*ducks" => [29232, 29232, ["EN"], ["koko.ni"], [""], ["migrating ducks"], 0, 0],
     :"split*wood" => [29247, 29247, ["SHYOU","SOU"], [""], [""], ["split wood"], 0, 0],
+    :"jostle" => [29319, 29319, ["HON"], ["hishi.meku","hishihishi","hashi.ru"], [""], ["jostle"], 0, 0],
     :"wild*dog" => [29357, 29357, [""], [""], [""], ["wild dog"], 0, 0],
     :"paranoid" => [29468, 29468, ["SAI"], ["sone.mu"], [""], ["paranoid"], 0, 0],
     :"baku" => [29519, 29519, ["BAKU","MYAKU"], [""], [""], ["baku"], 0, 0],

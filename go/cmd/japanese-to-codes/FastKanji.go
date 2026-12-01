@@ -1637,6 +1637,7 @@ var kanji_table = []kanji_table_entry{
 	{"jeweled*hairpin", 29640},
 	{"jiminy*cricket", 31162},
 	{"join", 20341},
+	{"jostle", 29319},
 	{"journey", 24448},
 	{"jubilation", 24950},
 	{"judgment", 21028},
