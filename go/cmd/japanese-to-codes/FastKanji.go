@@ -3119,6 +3119,7 @@ var kanji_table = []kanji_table_entry{
 	{"to*be*obstructed", 38282},
 	{"to*go", 24435},
 	{"to*mutter", 21599},
+	{"to*occupy*a*base", 25818},
 	{"toast", 28953},
 	{"tobacco", 33704},
 	{"together", 20849},

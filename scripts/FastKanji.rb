@@ -3244,6 +3244,7 @@ class KD
     :"pound*rice" => [25623, 25623, ["TOU"], ["tsu.ku","ka.tsu"], [""], ["pound rice"], 0, 0],
     :"bind" => [25638, 25638, ["JAKU","JOKU","DAKU","NYAKU"], ["kara.meru","-gara.mi"], [""], ["bind"], 0, 0],
     :"imitate" => [25720, 25720, ["MO","MOU","BAKUBO","MAKU"], [""], [""], ["imitate"], 0, 0],
+    :"to*occupy*a*base" => [25818, 25818, ["KYO","KO"], ["yo.ru"], [""], ["to occupy a base"], 0, 0],
     :"taskmaster" => [25909, 25909, ["HOKU"], [""], [""], ["taskmaster"], 0, 0],
     :"leisurely" => [25942, 25942, ["GOU"], ["aso.bu","ogo.ru"], [""], ["leisurely"], 0, 0],
     :"shredder" => [25949, 25949, ["HEI"], ["yabu.reru"], [""], ["shredder"], 0, 0],
