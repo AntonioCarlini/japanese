@@ -1657,6 +1657,7 @@ var kanji_table = []kanji_table_entry{
 	{"kill", 27578},
 	{"kiln", 31407},
 	{"kilometer", 31873},
+	{"kimono*skirt", 35076},
 	{"kindle", 28954},
 	{"king", 29579},
 	{"kitchen", 21416},

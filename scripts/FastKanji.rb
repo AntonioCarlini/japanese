@@ -3384,6 +3384,7 @@ class KD
     :"long*kimono" => [34945, 34945, ["EN","ON"], [""], [""], ["long kimono"], 0, 0],
     :"short*clothing" => [34978, 34978, ["HAN"], [""], [""], ["short clothing"], 0, 0],
     :"cloth*wrapper" => [34993, 34993, ["FUKU"], [""], [""], ["cloth wrapper"], 0, 0],
+    :"kimono*skirt" => [35076, 35076, [""], ["tsuma"], [""], ["kimono skirt"], 0, 0],
     :"old*west" => [35200, 35200, [""], [""], [""], ["old west"], 0, 0],
     :"accent" => [35355, 35355, ["KA"], ["tama.ru","tama.ri","ayamaru"], [""], ["accent"], 0, 0],
     :"doubtful" => [35357, 35357, ["GA","GE"], ["ibuka.ru"], [""], ["doubtful"], 0, 0],
