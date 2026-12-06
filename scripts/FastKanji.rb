@@ -3149,6 +3149,7 @@ class KD
     :"needless*to*say" => [22072, 22072, ["BU","MU"], ["sazo","sazoya","sazokashi"], [""], ["needless to say"], 0, 0],
     :"choke*up" => [22094, 22094, ["ITSU","ETSU"], ["mu.seru","muse.bu"], [""], ["choke up"], 0, 0],
     :"noisy" => [22122, 22122, ["SOU"], ["sawa.gu"], [""], ["noisy"], 0, 0],
+    :"burp" => [22123, 22123, ["I","AI","OKU"], ["aa","okubi"], [""], ["burp"], 0, 0],
     :"gnaw" => [22169, 22169, ["KOU","GOU"], ["ka.mu","ka.jiru"], [""], ["gnaw"], 0, 0],
     :"jeer" => [22211, 22211, ["SATSU","SOU"], ["haya.su","hayashi"], [""], ["jeer"], 0, 0],
     :"pent*in" => [22231, 22231, ["I","KOKU"], [""], [""], ["pent in"], 0, 0],
