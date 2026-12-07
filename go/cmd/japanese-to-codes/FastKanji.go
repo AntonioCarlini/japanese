@@ -177,6 +177,7 @@ var kanji_table = []kanji_table_entry{
 	{"authority", 27177},
 	{"autumn", 31179},
 	{"auxiliary", 38506},
+	{"averse", 28290},
 	{"awakening", 37266},
 	{"awe", 25964},
 	{"awl", 37648},
