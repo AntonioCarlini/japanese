@@ -214,6 +214,7 @@ var kanji_table = []kanji_table_entry{
 	{"barb", 20101},
 	{"barbarian", 34542},
 	{"barbarian*warrior", 25102},
+	{"barefooted", 36323},
 	{"bargain", 24265},
 	{"barking", 21536},
 	{"barley", 40614},

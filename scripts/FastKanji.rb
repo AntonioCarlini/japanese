@@ -3406,6 +3406,7 @@ class KD
     :"temple*visit" => [36093, 36093, ["SAI"], [""], [""], ["temple visit"], 0, 0],
     :"excess" => [36101, 36101, ["ZEI","SEI"], ["ibo"], [""], ["excess"], 0, 0],
     :"favouritism" => [36116, 36116, ["HI"], [""], [""], ["favouritism"], 0, 0],
+    :"barefooted" => [36323, 36323, ["SEN"], ["hadashi"], [""], ["barefooted"], 0, 0],
     :"totter" => [36361, 36361, ["ROU","RYOU"], [""], [""], ["totter"], 0, 0],
     :"ankle" => [36381, 36381, ["KA"], ["kurubushi"], [""], ["ankle"], 0, 0],
     :"stagger" => [36428, 36428, ["SOU","SHOU"], ["ugo.ku","yoro.meku"], [""], ["stagger"], 0, 0],
