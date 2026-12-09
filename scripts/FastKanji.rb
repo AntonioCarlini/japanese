@@ -3313,6 +3313,7 @@ class KD
     :"caveman" => [30098, 30098, ["DAKU","NYAKU","SOU","JOU","SHITSU"], ["ya.mu"], [""], ["caveman"], 0, 0],
     :"cramps" => [30169, 30169, ["KEI"], ["tsu.ru","hikits.ru"], [""], ["cramps"], 0, 0],
     :"constipation" => [30174, 30174, ["HI"], ["tsukae"], [""], ["constipation"], 0, 0],
+    :"birthmark" => [30179, 30179, ["SHI"], ["aza","hokuru"], [""], ["birthmark"], 0, 0],
     :"lump" => [30244, 30244, ["RYOU","RU"], ["kobu"], [""], ["lump"], 0, 0],
     :"hot*temper" => [30279, 30279, ["KAN"], ["hikitsuke"], [""], ["hot temper"], 0, 0],
     :"snowman" => [30339, 30339, ["BOU","BAKU"], ["katara","katadoru"], [""], ["snowman"], 0, 0],

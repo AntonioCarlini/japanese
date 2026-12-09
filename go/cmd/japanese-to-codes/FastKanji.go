@@ -275,6 +275,7 @@ var kanji_table = []kanji_table_entry{
 	{"bind", 25638},
 	{"birch", 27194},
 	{"bird", 40165},
+	{"birthmark", 30179},
 	{"bite", 21676},
 	{"bitter", 36771},
 	{"biwa", 29749},
