@@ -2859,6 +2859,7 @@ var kanji_table = []kanji_table_entry{
 	{"spiny", 26775},
 	{"spirit", 27671},
 	{"spirits", 38666},
+	{"spirits*of*mountains*and*streams", 39757},
 	{"spit", 21520},
 	{"splash", 27819},
 	{"spleen", 33086},

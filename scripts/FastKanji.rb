@@ -3454,6 +3454,7 @@ class KD
     :"mustache" => [39663, 39663, ["ZEN"], ["hige"], [""], ["mustache"], 0, 0],
     :"topknot" => [39671, 39671, ["KYOKU"], ["mage","wage"], [""], ["topknot"], 0, 0],
     :"three*legged*kettle" => [39730, 39730, ["KAKU","REKI"], ["kanae","heda.ter"], [""], ["three legged kettle"], 0, 0],
+    :"spirits*of*mountains*and*streams" => [39757, 39757, ["MOU","BOU"], [""], [""], ["spirits of mountains and streams"], 0, 0],
     :"hamachi" => [39788, 39788, ["HAN"], ["karei"], [""], ["hamachi"], 0, 0],
     :"preserved*sushi" => [39827, 39827, ["SA"], ["sushi"], [""], ["preserved sushi"], 0, 0],
     :"seagull*[old]" => [40407, 40407, ["OU"], ["kamome"], [""], ["seagull [old]"], 0, 0],
