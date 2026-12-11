@@ -3219,6 +3219,7 @@ var kanji_table = []kanji_table_entry{
 	{"twirl", 25754},
 	{"twist", 31998},
 	{"twist*rope", 31994},
+	{"twisted", 25303},
 	{"two", 20108},
 	{"two*hands", 24318},
 	{"two*people", 20174},
