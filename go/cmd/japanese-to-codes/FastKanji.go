@@ -1876,6 +1876,7 @@ var kanji_table = []kanji_table_entry{
 	{"medicine", 34220},
 	{"mediocre", 20961},
 	{"meeting", 20250},
+	{"meeting*[old]", 26371},
 	{"meeting*of*butchers", 20446},
 	{"meeting*primitive", 20156},
 	{"melancholy", 24962},
