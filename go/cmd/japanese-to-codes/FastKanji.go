@@ -1296,6 +1296,7 @@ var kanji_table = []kanji_table_entry{
 	{"give", 21577},
 	{"gland", 33146},
 	{"glaring*at", 30568},
+	{"gleam", 29004},
 	{"glimpse", 30629},
 	{"glistening", 27960},
 	{"glitter", 26249},
