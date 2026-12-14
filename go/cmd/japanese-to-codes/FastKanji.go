@@ -2553,6 +2553,7 @@ var kanji_table = []kanji_table_entry{
 	{"rose*of*sharon", 33308},
 	{"rot", 33104},
 	{"rotation", 26059},
+	{"rough", 24717},
 	{"rough*seas", 28760},
 	{"round", 20024},
 	{"round*primitive", 30552},
