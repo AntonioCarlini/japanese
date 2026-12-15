@@ -1729,6 +1729,7 @@ var kanji_table = []kanji_table_entry{
 	{"level", 22343},
 	{"levy", 36070},
 	{"lewd", 28139},
+	{"lice", 34417},
 	{"license", 20801},
 	{"licensed*quarters", 24275},
 	{"lick", 22039},

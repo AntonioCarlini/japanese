@@ -3384,6 +3384,7 @@ class KD
     :"goza*mat" => [34009, 34009, ["ZA"], ["goza"], [""], ["goza mat"], 0, 0],
     :"noble" => [34297, 34297, ["AI"], [""], [""], ["noble"], 0, 0],
     :"tiger*radical" => [34381, 34381, ["KO"], [""], [""], ["tiger radical"], 0, 0],
+    :"lice" => [34417, 34417, ["SHITSU"], ["shirami"], [""], ["lice"], 0, 0],
     :"green*caterpillar" => [34560, 34560, ["SHOKU","ZOKU"], ["imomushi"], [""], ["green caterpillar"], 0, 0],
     :"lizard" => [34612, 34612, ["EKI"], [""], [""], ["lizard"], 0, 0],
     :"bat" => [34656, 34656, ["FUKU"], [""], [""], ["bat"], 0, 0],
