@@ -3301,6 +3301,7 @@ class KD
     :"explosion" => [28856, 28856, ["TAKU","SA","SAKU"], [""], [""], ["explosion"], 0, 0],
     :"toast" => [28953, 28953, ["HOU","HAI"], ["hou.jiru","abu.ru"], [""], ["toast"], 0, 0],
     :"gleam" => [29004, 29004, ["KOU"], ["kirame.ku","kira.meku","kagaya.ku"], [""], ["gleam"], 0, 0],
+    :"kindling*fire" => [29118, 29118, ["SHI"], ["oko.ru","oko.su","sakan"], [""], ["kindling fire"], 0, 0],
     :"fester" => [29211, 29211, ["RAN"], ["tada.reru"], [""], ["fester"], 0, 0],
     :"vulture*(old)" => [29227, 29227, [""], [""], [""], ["vulture (old)"], 0, 0],
     :"reptile" => [29228, 29228, ["HA"], ["ka.ku","ha.u"], [""], ["reptile"], 0, 0],
