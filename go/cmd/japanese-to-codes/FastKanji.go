@@ -752,6 +752,7 @@ var kanji_table = []kanji_table_entry{
 	{"curriculum", 27508},
 	{"curse", 21610},
 	{"curtain", 24149},
+	{"curving*shoreline", 28595},
 	{"cut", 20999},
 	{"cylinder", 31570},
 	{"cyst", 22178},

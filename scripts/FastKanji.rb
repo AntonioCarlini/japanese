@@ -3293,6 +3293,7 @@ class KD
     :"go*upstream*(alternate)" => [28335, 28335, ["SO","SAKU"], ["sakanobo.ru"], [""], ["go upstream (alternate)"], 0, 0],
     :"dregs" => [28371, 28371, ["SHI","SAI"], ["ori","kasu"], [""], ["dregs"], 0, 0],
     :"bog" => [28580, 28580, ["TAKU"], ["sawa","uruo.i","uruo.su","tsuya"], [""], ["bog"], 0, 0],
+    :"curving*shoreline" => [28595, 28595, ["OU","IKU","OKU"], ["oki","kuma"], [""], ["curving shoreline"], 0, 0],
     :"large*waves" => [28734, 28734, ["RAN"], ["nami"], [""], ["large waves"], 0, 0],
     :"fire*below" => [28780, 28780, ["HYOU","KA"], [""], [""], ["fire below"], 0, 0],
     :"stir-fry" => [28818, 28818, ["SOU","SHOU"], ["i.ru","ita.meru"], [""], ["stir-fry"], 0, 0],
