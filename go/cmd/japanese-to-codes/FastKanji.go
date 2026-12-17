@@ -1005,6 +1005,7 @@ var kanji_table = []kanji_table_entry{
 	{"encroach", 20405},
 	{"end", 32066},
 	{"endpoint", 31455},
+	{"endurance", 24634},
 	{"endure", 24525},
 	{"enemy", 25973},
 	{"england", 33521},

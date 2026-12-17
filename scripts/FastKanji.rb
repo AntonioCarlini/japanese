@@ -3218,6 +3218,7 @@ class KD
     :"state*of*mind" => [24516, 24516, ["SHIN"], ["kokoro"], [""], ["state of mind"], 0, 0],
     :"surmise" => [24534, 24534, ["SON"], ["haka.ru"], [""], ["surmise"], 0, 0],
     :"hastily" => [24625, 24625, ["SOU"], ["niwaka","awa.teru"], [""], ["hastily"], 0, 0],
+    :"endurance" => [24634, 24634, [""], [""], ["kora.eru"], ["endurance"], 0, 0],
     :"idiotic" => [24653, 24653, ["KOU"], ["tobo.keru","ho.reru"], [""], ["idiotic"], 0, 0],
     :"rough" => [24717, 24717, ["KAN"], ["takesi","arashi"], [""], ["rough"], 0, 0],
     :"pulsate" => [24760, 24760, ["KI"], [""], [""], ["pulsate"], 0, 0],
