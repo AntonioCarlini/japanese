@@ -274,6 +274,7 @@ def generate_html_table(entries, heisig_keyword_map, kanji_referenced_by_map, ka
                 border: 1px solid black;
                 padding: 8px;
                 text-align: left;
+                vertical-align: top;
             }
             th {
                 background-color: #f2f2f2;
