@@ -3353,6 +3353,7 @@ class KD
     :"twist*rope" => [31994, 31994, ["KYUU"], ["tada.su","azana.u"], [""], ["twist rope"], 0, 0],
     :"complication" => [32006, 32006, ["U"], ["maga.ru","megu.ru"], [""], ["complication"], 0, 0],
     :"thread*[old]" => [32114, 32114, ["SHI"], ["ito"], [""], ["thread [old]"], 0, 0],
+    :"ample" => [32189, 32189, ["SHAKU"], ["ada","shina.yaka","yuru.yaka"], [""], ["ample"], 0, 0],
     :"hanging" => [32266, 32266, ["I","EI"], ["kubi.ru","kubi.reru"], [""], ["hanging"], 0, 0],
     :"ply" => [32274, 32274, ["SHI","SA"], ["yo.ru"], [""], ["ply"], 0, 0],
     :"eyes" => [32594, 32594, ["MOU","BOU"], ["amigashira","yokome"], [""], ["eyes"], 0, 0],

@@ -87,6 +87,7 @@ var kanji_table = []kanji_table_entry{
 	{"ambition", 26395},
 	{"ambrosial", 39336},
 	{"amicable", 25027},
+	{"ample", 32189},
 	{"ancestor", 31062},
 	{"ancestral*shrine", 31074},
 	{"ancestral*tablet", 31056},
