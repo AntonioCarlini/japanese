@@ -1198,6 +1198,7 @@ var kanji_table = []kanji_table_entry{
 	{"flour", 31881},
 	{"flourish", 26628},
 	{"flower", 33457},
+	{"flower*bud", 34174},
 	{"flower*pot", 29942},
 	{"flower*primitive", 33401},
 	{"fluid", 28082},

@@ -3388,6 +3388,7 @@ class KD
     :"boil*up" => [33593, 33593, ["JYO","NYO"], ["yu.eru","u.teru"], [""], ["boil up"], 0, 0],
     :"goosefoot" => [33713, 33713, ["RAI","RI"], ["akaza","awachi","kougai"], [""], ["goosefoot"], 0, 0],
     :"goza*mat" => [34009, 34009, ["ZA"], ["goza"], [""], ["goza mat"], 0, 0],
+    :"flower*bud" => [34174, 34174, ["RAI"], ["tsubomi"], [""], ["flower bud"], 0, 0],
     :"noble" => [34297, 34297, ["AI"], [""], [""], ["noble"], 0, 0],
     :"tiger*radical" => [34381, 34381, ["KO"], [""], [""], ["tiger radical"], 0, 0],
     :"lice" => [34417, 34417, ["SHITSU"], ["shirami"], [""], ["lice"], 0, 0],
