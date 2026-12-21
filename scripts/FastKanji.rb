@@ -3215,6 +3215,7 @@ class KD
     :"to*go" => [24435, 24435, ["TEKI"], ["tatazu.mu"], [""], ["to go"], 0, 0],
     :"stray" => [24439, 24439, ["HOU"], ["samayo.u"], [""], ["stray"], 0, 0],
     :"roaming" => [24458, 24458, ["KAI","KUWAI","E"], ["samayo.u"], [""], ["roaming"], 0, 0],
+    :"wander" => [24472, 24472, ["HAI"], ["samayo.u"], [""], ["wander"], 0, 0],
     :"wander*around" => [24488, 24488, ["KOU"], ["samayo.u"], [""], ["wander around"], 0, 0],
     :"state*of*mind" => [24516, 24516, ["SHIN"], ["kokoro"], [""], ["state of mind"], 0, 0],
     :"surmise" => [24534, 24534, ["SON"], ["haka.ru"], [""], ["surmise"], 0, 0],

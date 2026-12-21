@@ -3330,6 +3330,7 @@ var kanji_table = []kanji_table_entry{
 	{"walking*legs", 22786},
 	{"walking*stick", 20008},
 	{"wall", 22721},
+	{"wander", 24472},
 	{"wander*around", 24488},
 	{"wandering", 28010},
 	{"war", 25126},
