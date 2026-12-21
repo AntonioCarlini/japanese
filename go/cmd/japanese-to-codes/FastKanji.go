@@ -1451,6 +1451,7 @@ var kanji_table = []kanji_table_entry{
 	{"heavens", 22825},
 	{"heavy", 37325},
 	{"hedge", 22435},
+	{"heel", 36405},
 	{"hegemony", 35207},
 	{"heights", 38442},
 	{"heir", 21987},

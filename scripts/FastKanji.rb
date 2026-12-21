@@ -3422,6 +3422,7 @@ class KD
     :"barefooted" => [36323, 36323, ["SEN"], ["hadashi"], [""], ["barefooted"], 0, 0],
     :"totter" => [36361, 36361, ["ROU","RYOU"], [""], [""], ["totter"], 0, 0],
     :"ankle" => [36381, 36381, ["KA"], ["kurubushi"], [""], ["ankle"], 0, 0],
+    :"heel" => [36405, 36405, ["SHOU"], ["kakato","kubi.su","kibi.su","tsu.gu"], [""], ["heel"], 0, 0],
     :"stagger" => [36428, 36428, ["SOU","SHOU"], ["ugo.ku","yoro.meku"], [""], ["stagger"], 0, 0],
     :"dodge" => [36529, 36529, ["TA"], ["kawa.su"], [""], ["dodge"], 0, 0],
     :"squeek" => [36555, 36555, ["ATSU"], ["kishi.ru","kishi.ku"], [""], ["squeek"], 0, 0],
