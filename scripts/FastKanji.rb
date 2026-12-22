@@ -3180,6 +3180,7 @@ class KD
     :"ginger" => [23004, 23004, ["KYOU","GA"], ["kou"], [""], ["ginger"], 0, 0],
     :"constellation" => [23044, 23044, ["RU","ROU"], ["tsuna.gu","hi.ku"], [""], ["constellation"], 0, 0],
     :"flirt" => [23194, 23194, ["BI"], ["ko.biru"], [""], ["flirt"], 0, 0],
+    :"supple" => [23243, 23243, ["JOU","JAKU","DEKI"], ["nayo.yakana","shinaya.ka","tao.yaka"], [""], ["supple"], 0, 0],
     :"fledgling" => [23386, 23386, ["FU"], ["tamago","haguku.mu"], [""], ["fledgling"], 0, 0],
     :"sooner*or*later" => [23408, 23408, ["JUKU"], ["izure","tare"], [""], ["sooner or later"], 0, 0],
     :"hatch" => [23413, 23413, ["FU"], ["kae.su"], [""], ["hatch"], 0, 0],

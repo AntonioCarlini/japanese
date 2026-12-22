@@ -3011,6 +3011,7 @@ var kanji_table = []kanji_table_entry{
 	{"superfluous", 20887},
 	{"superintend", 23472},
 	{"supinate", 33253},
+	{"supple", 23243},
 	{"supplement", 35036},
 	{"suppose", 23384},
 	{"surface", 34920},
