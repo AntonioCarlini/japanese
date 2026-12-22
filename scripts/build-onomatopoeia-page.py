@@ -1,4 +1,4 @@
-  #!/usr/bin/env python3
+#!/usr/bin/env python3
 
 import argparse
 import pykakasi
@@ -62,7 +62,7 @@ function toggle(id) {
     html.append("<body>")
 
     html.append("<table>")
-    html.append("<tr><th>Word</th><th>Category</th><th>Sentences</th></tr>")
+    html.append("<tr><th>Word</th><th>Category</th><th>Definition</th><th>Sentences</th></tr>")
 
     kakasi = pykakasi.kakasi()
     hiragana_dict = {}
@@ -98,8 +98,6 @@ function toggle(id) {
             else:
                 keyword = word
 
-            sen_id = f"sen_{i}_{j}"
-
             # Row for the word
             html.append("<tr>")
             definition = cat_entry.get('definition')
@@ -107,9 +105,24 @@ function toggle(id) {
             # Word
             html.append(f"<tr><td><span title='{definition}'>{keyword}</span></td>")
 
-            # Category (currently empty)
+            # Category
             html.append(f"<td>{category}</td>")
+
+            # Definition
+            def_id = f"def_{i}_{j}"
+            def_text = f"<br>{definition}"
+
+            if not definition:
+                html.append("<td></td>")
+            else:
+                html.append(
+                f"<td><a href='#' onclick=\"toggle('{def_id}');return false;\">D</a>"
+                f"<div id='{def_id}' class='hidden'>{def_text}</div></td>"
+            )
             
+            # Sentences
+            sen_id = f"sen_{i}_{j}"
+
             sentence_texts = "<br>".join(
               [f'<span title="{s["english"]}">{s["jp"].replace(word, f"<b>{word}</b>")}</span>' for s in sentences]
             )
