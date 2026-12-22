@@ -3161,6 +3161,7 @@ class KD
     :"dusty" => [22467, 22467, ["AI"], ["hokori","chiri"], [""], ["dusty"], 0, 0],
     :"mario" => [22518, 22518, ["GEI","SEI"], ["u.eru","waza","ikihoi"], [""], ["Mario"], 0, 0],
     :"piranha*plant" => [22535, 22535, [""], [""], [""], ["piranha plant"], 0, 0],
+    :"ruins" => [22687, 22687, ["KYO"], ["ato"], [""], ["ruins"], 0, 0],
     :"porter" => [22764, 22764, ["NIN","JIN","I"], ["mizunoe"], [""], ["porter"], 0, 0],
     :"drumhead" => [22772, 22772, ["SHU","CHU"], ["tateru"], [""], ["drumhead"], 0, 0],
     :"i*[old]" => [22777, 22777, ["ICHI","ITSU"], ["hitotsu"], [""], ["I [old]"], 0, 0],

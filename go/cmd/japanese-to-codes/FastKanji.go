@@ -2578,6 +2578,7 @@ var kanji_table = []kanji_table_entry{
 	{"rudder", 33333},
 	{"rue", 24936},
 	{"rugged*mountains", 23834},
+	{"ruins", 22687},
 	{"rule", 21063},
 	{"ruled*lines", 32619},
 	{"rumble", 36703},
