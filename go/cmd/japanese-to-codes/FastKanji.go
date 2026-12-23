@@ -2788,6 +2788,7 @@ var kanji_table = []kanji_table_entry{
 	{"sled", 27207},
 	{"sleep", 30496},
 	{"sleeve", 34966},
+	{"sleigh", 36684},
 	{"slender", 32330},
 	{"slender*bamboo", 31712},
 	{"sliding*door", 35158},

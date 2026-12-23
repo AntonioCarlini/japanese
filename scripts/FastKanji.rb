@@ -3429,6 +3429,7 @@ class KD
     :"stagger" => [36428, 36428, ["SOU","SHOU"], ["ugo.ku","yoro.meku"], [""], ["stagger"], 0, 0],
     :"dodge" => [36529, 36529, ["TA"], ["kawa.su"], [""], ["dodge"], 0, 0],
     :"squeek" => [36555, 36555, ["ATSU"], ["kishi.ru","kishi.ku"], [""], ["squeek"], 0, 0],
+    :"sleigh" => [36684, 36684, [""], ["sori"], [""], ["sleigh"], 0, 0],
     :"run*over" => [36706, 36706, ["REKI"], ["hi.ku","kishi.ru"], [""], ["run over"], 0, 0],
     :"ketchup" => [36767, 36767, ["HEKI","HI"], ["kimi","hira.ku","me.su"], [""], ["ketchup"], 0, 0],
     :"road*primitive" => [36790, 36790, ["CHAKU"], [""], [""], ["road primitive"], 0, 0],
