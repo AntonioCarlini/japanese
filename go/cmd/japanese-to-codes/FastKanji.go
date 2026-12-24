@@ -406,6 +406,7 @@ var kanji_table = []kanji_table_entry{
 	{"burn", 29123},
 	{"burnish", 29811},
 	{"burp", 22123},
+	{"burst", 21128},
 	{"bury", 22475},
 	{"bush*clover", 33833},
 	{"bushes", 20016},

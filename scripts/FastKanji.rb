@@ -3111,6 +3111,7 @@ class KD
     :"scrape*off" => [21038, 21038, ["KATSU"], ["koso.geru","kezu.ru"], [""], ["scrape off"], 0, 0],
     :"opposed" => [21068, 21068, ["RATSU"], ["moto.ru"], [""], ["opposed"], 0, 0],
     :"peels*off*[old]" => [21085, 21085, ["HAKU","HOKU"], ["he.gu","hezu.ru","mu.ku","mu.keru","ha.gareru","ha.gu","hageru","ha.gasu"], [""], ["peels off [old]"], 0, 0],
+    :"burst" => [21128, 21128, ["HEKI","HYAKU"], ["tsunza.ku","saku"], [""], ["burst"], 0, 0],
     :"bound*up" => [21241, 21241, ["HOU"], ["tsutsu.mu"], [""], ["bound up"], 0, 0],
     :"double*knot" => [21254, 21254, ["SOU"], ["isoga.shii"], [""], ["double knot"], 0, 0],
     :"handful" => [21258, 21258, ["KIKU","KOKU"], ["musu.bu","suku.u","tango","koro"], [""], ["handful"], 0, 0],
