@@ -3209,6 +3209,7 @@ class KD
     :"both*hands" => [24320, 24320, [""], [""], [""], ["both hands"], 0, 0],
     :"arrow*primitive" => [24331, 24331, ["YOKU"], ["igurumi"], [""], ["arrow primitive"], 0, 0],
     :"dollar" => [24343, 24343, ["FUSTU","HOCHI"], ["doru","zu"], [""], ["dollar"], 0, 0],
+    :"crossbow" => [24361, 24361, ["DO"], ["ooyumi","ishiyumi"], [""], ["crossbow"], 0, 0],
     :"broom*primitive" => [24400, 24400, ["KEI"], [""], [""], ["broom primitive"], 0, 0],
     :"broom*primitive*(old)" => [24401, 24401, ["KEI"], [""], [""], ["broom primitive (old)"], 0, 0],
     :"old*videotape" => [24404, 24404, ["ROKU"], ["kiza.mu"], [""], ["old videotape"], 0, 0],

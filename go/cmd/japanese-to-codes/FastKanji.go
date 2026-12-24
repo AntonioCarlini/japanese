@@ -728,6 +728,7 @@ var kanji_table = []kanji_table_entry{
 	{"crock", 22775},
 	{"crocodile*eyes", 20029},
 	{"crooked", 26505},
+	{"crossbow", 24361},
 	{"crossing", 36795},
 	{"crouch", 31462},
 	{"crow", 28879},
