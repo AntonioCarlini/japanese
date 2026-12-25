@@ -1219,6 +1219,7 @@ var kanji_table = []kanji_table_entry{
 	{"foolish", 24858},
 	{"foot", 21582},
 	{"foot*of*a*mountain", 40595},
+	{"foot*warmer", 29173},
 	{"footgear", 23653},
 	{"foothold", 25312},
 	{"footnote", 35387},
