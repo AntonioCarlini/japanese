@@ -1524,6 +1524,7 @@ var kanji_table = []kanji_table_entry{
 	{"however", 20294},
 	{"hug", 25793},
 	{"human*legs", 20799},
+	{"human*sacrifice", 36100},
 	{"humanity", 20161},
 	{"humiliate", 32670},
 	{"humility", 24910},

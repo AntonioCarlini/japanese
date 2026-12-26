@@ -3423,6 +3423,7 @@ class KD
     :"skunk" => [35960, 35960, ["TAI","CHI"], [""], [""], ["skunk"], 0, 0],
     :"belittle" => [36022, 36022, ["HEN"], ["kena.su","otoshi.meru","oto.su"], [""], ["belittle"], 0, 0],
     :"temple*visit" => [36093, 36093, ["SAI"], [""], [""], ["temple visit"], 0, 0],
+    :"human*sacrifice" => [36100, 36100, ["SHI"], ["nie"], [""], ["human sacrifice"], 0, 0],
     :"excess" => [36101, 36101, ["ZEI","SEI"], ["ibo"], [""], ["excess"], 0, 0],
     :"favouritism" => [36116, 36116, ["HI"], [""], [""], ["favouritism"], 0, 0],
     :"barefooted" => [36323, 36323, ["SEN"], ["hadashi"], [""], ["barefooted"], 0, 0],
