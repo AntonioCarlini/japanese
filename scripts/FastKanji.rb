@@ -3461,6 +3461,8 @@ class KD
     :"old*blue" => [38737, 38737, [""], [""], [""], ["old blue"], 0, 0],
     :"[old]*quiet" => [38748, 38748, ["SEI","JOU"], ["shizu-","shizu.ka","shizu.maru","shizu.meru"], [""], ["[old] quiet"], 0, 0],
     :"smooth*leather" => [38780, 38780, ["TAN","TACHI","TATSU"], ["name.su","nameshigawa"], [""], ["smooth leather"], 0, 0],
+    :"push*swing" => [38822, 38822, ["SHUU"], ["furan.ni","shirigai"], [""], ["push swing"], 0, 0],
+    :"trapeze" => [38854, 38854, ["SEN"], [""], [""], ["trapeze"], 0, 0],
     :"locket" => [38859, 38859, ["I"], ["somu.ku"], [""], ["locket"], 0, 0],
     :"green*onion" => [38893, 38893, ["KYUU","KU"], [""], [""], ["green onion"], 0, 0],
     :"wild*onions" => [38897, 38897, ["SEN"], ["yamanira"], [""], ["wild onions"], 0, 0],
