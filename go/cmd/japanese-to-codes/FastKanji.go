@@ -1708,6 +1708,7 @@ var kanji_table = []kanji_table_entry{
 	{"large*goose", 40251},
 	{"large*hill", 38428},
 	{"large*waves", 28734},
+	{"lash", 38851},
 	{"lass", 23330},
 	{"last*day*of*the*month", 26214},
 	{"lastly", 30050},
