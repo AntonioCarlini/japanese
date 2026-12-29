@@ -2325,6 +2325,7 @@ var kanji_table = []kanji_table_entry{
 	{"preface", 24207},
 	{"prefecture", 30476},
 	{"pregnancy", 22922},
+	{"prepare", 25333},
 	{"present", 29694},
 	{"presents", 36104},
 	{"preserved*sushi", 39827},

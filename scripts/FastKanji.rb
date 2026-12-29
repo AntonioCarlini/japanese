@@ -3245,6 +3245,7 @@ class KD
     :"well*now" => [25192, 25192, ["SA"], ["sate","sa.su"], [""], ["well now"], 0, 0],
     :"twisted" => [25303, 25303, ["OU","YOU","IKU","YUU"], ["neji.reru","koji.reru","su.neru","neji.keru"], [""], ["twisted"], 0, 0],
     :"be*imminent" => [25326, 25326, ["KATSU","KETSU","KITSU"], ["hatara.ku"], [""], ["be imminent"], 0, 0],
+    :"prepare" => [25333, 25333, ["SON"], ["koshira.eru"], [""], ["prepare"], 0, 0],
     :"knead" => [25423, 25423, ["NETSU","TETSU","NECHI"], ["ko.neru","ne.ru","tsku.neru"], [""], ["knead"], 0, 0],
     :"distort" => [25449, 25449, ["REI","RETSU"], ["yoji.ru","ne.jiru","neji.reru","moji.ru"], [""], ["distort"], 0, 0],
     :"roll*up" => [25458, 25458, ["KEN"], ["ma.ku","ma.kuru","maku.ru","meku.ru","maku.reru"], [""], ["roll up"], 0, 0],
