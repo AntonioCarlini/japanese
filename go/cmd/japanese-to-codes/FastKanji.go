@@ -105,6 +105,7 @@ var kanji_table = []kanji_table_entry{
 	{"animal*tracks", 37318},
 	{"ankle", 36381},
 	{"annexed", 28155},
+	{"anniversary", 26398},
 	{"ant", 34811},
 	{"anti-", 21453},
 	{"antique", 21831},

@@ -3269,6 +3269,7 @@ class KD
     :"clearly" => [26224, 26224, ["SHAKU","SEKI"], ["akiraka"], [""], ["clearly"], 0, 0],
     :"siesta" => [26359, 26359, ["KATSU"], ["nanzo","itsu","izukun","zo","nani"], [""], ["siesta"], 0, 0],
     :"meeting*[old]" => [26371, 26371, ["KAI","E"], ["a.u","a.waseru","atsu.maru"], [""], ["meeting [old]"], 0, 0],
+    :"anniversary" => [26398, 26398, ["KI","GO"], [""], [""], ["anniversary"], 0, 0],
     :"hazy" => [26407, 26407, ["ROU"], ["oboru"], [""], ["hazy"], 0, 0],
     :"resin" => [26415, 26415, [""], [""], [""], ["resin"], 0, 0],
     :"branches*(alternate)" => [26422, 26422, ["DA","TA"], ["eda"], [""], ["branches (alternate)"], 0, 0],
