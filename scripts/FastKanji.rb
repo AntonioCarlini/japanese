@@ -3464,6 +3464,7 @@ class KD
     :"mist" => [38724, 38724, ["AI"], ["moya"], [""], ["mist"], 0, 0],
     :"old*blue" => [38737, 38737, [""], [""], [""], ["old blue"], 0, 0],
     :"[old]*quiet" => [38748, 38748, ["SEI","JOU"], ["shizu-","shizu.ka","shizu.maru","shizu.meru"], [""], ["[old] quiet"], 0, 0],
+    :"bow*to" => [38753, 38753, ["HI","BI","MI"], ["nabi.ku","nai","wa.keru"], [""], ["bow to"], 0, 0],
     :"smooth*leather" => [38780, 38780, ["TAN","TACHI","TATSU"], ["name.su","nameshigawa"], [""], ["smooth leather"], 0, 0],
     :"push*swing" => [38822, 38822, ["SHUU"], ["furan.ni","shirigai"], [""], ["push swing"], 0, 0],
     :"lash" => [38851, 38851, ["DATSU","TATSU"], [""], [""], ["lash"], 0, 0],

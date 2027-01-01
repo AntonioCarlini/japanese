@@ -346,6 +346,7 @@ var kanji_table = []kanji_table_entry{
 	{"bounding*main", 28361},
 	{"bountiful", 35914},
 	{"bow", 24339},
+	{"bow*to", 38753},
 	{"bowl", 37474},
 	{"bowstring", 24358},
 	{"box", 31665},
