@@ -2242,6 +2242,7 @@ var kanji_table = []kanji_table_entry{
 	{"pillage", 25504},
 	{"pillar", 26609},
 	{"pillow", 26517},
+	{"pincers", 34735},
 	{"pinch", 25688},
 	{"pine*tree", 26494},
 	{"pining", 24917},
